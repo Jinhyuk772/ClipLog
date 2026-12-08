@@ -1,0 +1,17 @@
+## Interface: 16001, 11509
+## Title: ClipLog
+## Notes: Logs gameplay events with on-screen sync markers, for lining up video recordings while editing.
+## Author: Noowanda
+## Version: 0.35.0
+## SavedVariables: ClipLogDB, ClipLogMeta
+## OptionalDeps: Questie
+## X-Category: Miscellaneous
+
+QuestTypes.lua
+ClipLog.lua
+ClipLogCam.lua
+ClipLogClips.lua
+ClipLogCast.lua
+ClipLogQuest.lua
+ClipLogObjects.lua
+ClipLogStudio.lua

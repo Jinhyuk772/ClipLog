@@ -1,0 +1,23 @@
+<Bindings>
+	<Binding name="CLIPLOG_HIGHLIGHT" header="CLIPLOG">
+		ClipLog_Hotkey("highlight")
+	</Binding>
+	<Binding name="CLIPLOG_SKIP">
+		ClipLog_Hotkey("skip")
+	</Binding>
+	<Binding name="CLIPLOG_CHAPTER">
+		ClipLog_Hotkey("chapter")
+	</Binding>
+	<Binding name="CLIPLOG_SCENE">
+		ClipLog_Hotkey("scene")
+	</Binding>
+	<Binding name="CLIPLOG_CHAR">
+		ClipLog_CharHide(nil, "key")
+	</Binding>
+	<Binding name="CLIPLOG_CLIP">
+		ClipLog_Clip()
+	</Binding>
+	<Binding name="CLIPLOG_CLIPBOOK">
+		ClipLog_ClipBook()
+	</Binding>
+</Bindings>
